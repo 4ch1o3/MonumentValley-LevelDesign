@@ -1,8 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
-
 using UnityEngine;
-using UnityEngine.UIElements;
 using DG.Tweening;
 
 public class PlayerController : MonoBehaviour
@@ -92,11 +90,12 @@ public class PlayerController : MonoBehaviour
             finalPath.Add(cube);
             if (cube.GetComponent<Walkable>().previousBlock != null)
                 cube = cube.GetComponent<Walkable>().previousBlock;
-            else
+            else {
                 return;
+            }
         }
 
-        // finalPath.Insert(0, clickedCube);
+        finalPath.Insert(0, clickedCube);
 
         // FollowPath();
         FollowPathDOTween();        

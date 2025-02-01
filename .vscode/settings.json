@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "ortho-test.sln"
+    "dotnet.defaultSolution": "MonumentValley-LevelDesign.sln"
 }
