@@ -21,9 +21,8 @@ public class Walkable : MonoBehaviour
     public Vector3 GetWalkPoint() {
         float stair = isStair ? stairOffset : 0;
         float ladder = isLadder ? ladderOffset : 0;
-
-        return transform.position + transform.forward * walkPointOffset - transform.forward * stair - transform.forward * ladder - transform.right * ladder;
-        // return transform.position + transform.up * walkPointOffset - transform.up * stair;
+        
+        return transform.position + transform.up * walkPointOffset - transform.up * stair - transform.right * ladder - transform.up * ladder;
 
     }
 

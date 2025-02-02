@@ -13,6 +13,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         RayCastDown();
+        Debug.Log("start");
     }
     
     void Update() {
@@ -22,6 +23,7 @@ public class PlayerController : MonoBehaviour
             Ray mouseRay = Camera.main.ScreenPointToRay(Input.mousePosition); RaycastHit mouseHit;
 
             if (Physics.Raycast(mouseRay, out mouseHit)) {
+
                 if (mouseHit.transform.GetComponent<Walkable>() != null) {
                     clickedCube = mouseHit.transform;
 
@@ -107,7 +109,7 @@ public class PlayerController : MonoBehaviour
         walking = true;
 
         for (int i = finalPath.Count - 1; i > 0; i--) {
-            s.Append(transform.DOMove(finalPath[i].GetComponent<Walkable>().GetWalkPoint(), .2f).SetEase(Ease.Linear));
+            s.Append(transform.DOMove(finalPath[i].GetComponent<Walkable>().GetWalkPoint(), .1f).SetEase(Ease.Linear));
         }
 
         

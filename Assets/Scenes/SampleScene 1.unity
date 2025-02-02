@@ -209,8 +209,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 1
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.4
+  ladderOffset: 1.05
 --- !u!64 &27864646
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2458,8 +2460,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!1 &88155007
 GameObject:
   m_ObjectHideFlags: 0
@@ -4933,8 +4937,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 1
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.4
+  ladderOffset: 1.05
 --- !u!1 &629205883
 GameObject:
   m_ObjectHideFlags: 0
@@ -5307,8 +5313,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!1 &664337111
 GameObject:
   m_ObjectHideFlags: 0
@@ -5681,8 +5689,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!43 &670059431
 Mesh:
   m_ObjectHideFlags: 0
@@ -5887,8 +5897,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!64 &731486428
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -7554,8 +7566,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!1 &1229164146
 GameObject:
   m_ObjectHideFlags: 0
@@ -7928,8 +7942,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!43 &1348250959
 Mesh:
   m_ObjectHideFlags: 0
@@ -8467,8 +8483,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!1 &1496425651
 GameObject:
   m_ObjectHideFlags: 0
@@ -8841,8 +8859,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!43 &1501465816
 Mesh:
   m_ObjectHideFlags: 0
@@ -9214,8 +9234,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!64 &1567049394
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11793,8 +11815,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 1
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.4
+  ladderOffset: 1.05
 --- !u!1 &1923392387
 GameObject:
   m_ObjectHideFlags: 0
@@ -12167,8 +12191,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 0
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.1
+  ladderOffset: 1.05
 --- !u!43 &1998722171
 Mesh:
   m_ObjectHideFlags: 0
@@ -14250,8 +14276,10 @@ MonoBehaviour:
     active: 1
   previousBlock: {fileID: 0}
   isStair: 1
+  isLadder: 0
   walkPointOffset: 0.5
   stairOffset: 0.4
+  ladderOffset: 1.05
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
