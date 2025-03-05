@@ -14,9 +14,9 @@ public class Walkable : MonoBehaviour
     public bool isLadder = false;
     
     [Header("Offsets")]
-    public float walkPointOffset = 1.05f;
+    public float walkPointOffset = 0.5f;
     public float stairOffset = .1f;
-    public float ladderOffset = 1.05f;
+    public float ladderOffset = 0.5f;
     
     public Vector3 GetWalkPoint() {
         float stair = isStair ? stairOffset : 0;

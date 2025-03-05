@@ -502,23 +502,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.00000031292436
+      value: -0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -526,10 +526,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8136900059214092507, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -6885823866974468975, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
@@ -548,6 +552,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 7fb3f9cf8eb47af428c9f0042d33b355, type: 2}
+    - target: {fileID: -4563750907634979139, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -4309507131204858207, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6
@@ -570,6 +578,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3474070640192339873, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3065239733416773332, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2955720745972333281, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -2653725675135022783, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
@@ -616,6 +632,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RotatablePivot
       objectReference: {fileID: 0}
+    - target: {fileID: 2121300663449791523, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2137876632885224373, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -628,6 +648,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 7fb3f9cf8eb47af428c9f0042d33b355, type: 2}
+    - target: {fileID: 4552268626791849461, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4822317624019424343, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -639,6 +663,10 @@ PrefabInstance:
     - target: {fileID: 7961016745009828176, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalPosition.z
       value: -6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8143474890036660132, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8173871736525174962, guid: 6b27a39c3f933834f8dbdaede538aa74, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1191,14 +1219,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 535809352}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 349199164}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!64 &542210668
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2041,6 +2069,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1017543010}
+  - component: {fileID: 1017543011}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -2063,6 +2092,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1017543011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1017543009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534101138741b940b226e818dfc99da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pathConditions:
+  - pathConditionName: 
+  pivots:
+  - {fileID: 0}
+  objectsToHide:
+  - {fileID: 0}
+  player: {fileID: 1003176220}
 --- !u!114 &1050765155
 MonoBehaviour:
   m_ObjectHideFlags: 0

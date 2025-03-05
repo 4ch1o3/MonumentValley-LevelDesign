@@ -1,7 +1,12 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using DG.Tweening;
+using JetBrains.Annotations;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using UnityEngine.WSA;
 
 public class GameManager : MonoBehaviour
 {
@@ -41,11 +46,29 @@ public class GameManager : MonoBehaviour
         if (player.walking) {
             return;
         }
+
+        if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.LeftArrow)) {
+            int multiplier = Input.GetKey(KeyCode.RightArrow) ? 1 : -1;
+            pivots[0].DOComplete();
+            pivots[0].DORotate(new Vector3(0, 90 * multiplier, 0), .6f, RotateMode.WorldAxisAdd).SetEase(Ease.OutBack);
+        }
+
+        foreach(Transform t in objectsToHide) {
+            t.gameObject.SetActive(pivots[0].eulerAngles.y > 45 && pivots[0].eulerAngles.y < 90 + 45);
+        }
+
+        if (Input.GetKeyDown(KeyCode.R)) {
+            SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().name); // why async?
+        }
     }
 
-
+    public void RotateRightPivot() {
+        pivots[1].DOComplete();
+        pivots[1].DORotate(new Vector3(0, 0, 90), .6f).SetEase(Ease.OutBack);
+    }
 }
 
+[System.Serializable] // why serialize??
 public class PathCondition {
     public string pathConditionName;
     public List<Condition> conditions;

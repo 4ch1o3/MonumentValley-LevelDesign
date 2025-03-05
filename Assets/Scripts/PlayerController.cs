@@ -24,12 +24,15 @@ public class PlayerController : MonoBehaviour
 
             if (Physics.Raycast(mouseRay, out mouseHit)) {
 
+
                 if (mouseHit.transform.GetComponent<Walkable>() != null) {
+
                     clickedCube = mouseHit.transform;
 
                     FindPath();
                 }
             }
+
         }
 
         
