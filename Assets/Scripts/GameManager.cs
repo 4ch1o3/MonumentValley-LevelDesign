@@ -11,7 +11,7 @@ using UnityEngine.WSA;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
-    public List<PathCondition> pathConditions;
+    public List<PathCondition> pathConditions = new List<PathCondition>();
     public List<Transform> pivots;
 
     public Transform[] objectsToHide;

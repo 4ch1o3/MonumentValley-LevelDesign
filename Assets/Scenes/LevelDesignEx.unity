@@ -235,7 +235,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pathConditions:
-  - pathConditionName: 
+  - pathConditionName: LeftConnection
+  - pathConditionName: RightConnection
+  - pathConditionName: CenterConnection
   pivots:
   - {fileID: 142344016047515578}
   - {fileID: 5779658200098040406}
@@ -250,7 +252,7 @@ Transform:
   m_GameObject: {fileID: 170982108}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.7529163, y: 5.429733, z: -0.14299105}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1613,7 +1615,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 1
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
