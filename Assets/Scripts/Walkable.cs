@@ -31,6 +31,12 @@ public class Walkable : MonoBehaviour
         // float stair = isStair ? .4f : 0;
         Gizmos.DrawSphere(GetWalkPoint(), .1f);
 
+        foreach (GamePath path in possiblePaths) {
+            if (path.target == null) 
+                return;
+            Gizmos.color = path.active ? Color.black : Color.clear;
+            Gizmos.DrawLine(GetWalkPoint(), path.target.GetComponent<Walkable>().GetWalkPoint());
+        }
     }
 }
 

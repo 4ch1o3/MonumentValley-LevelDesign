@@ -1,12 +1,8 @@
-using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using DG.Tweening;
-using JetBrains.Annotations;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
-using UnityEngine.WSA;
+
 
 public class GameManager : MonoBehaviour
 {
@@ -37,7 +33,7 @@ public class GameManager : MonoBehaviour
                     count += 1;
                 }
             }
-
+            
             foreach (SinglePath sp in pc.paths) {
                 sp.block.possiblePaths[sp.index].active = (count == pc.conditions.Count);
             }
@@ -48,23 +44,32 @@ public class GameManager : MonoBehaviour
         }
 
         if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.LeftArrow)) {
-            int multiplier = Input.GetKey(KeyCode.RightArrow) ? 1 : -1;
-            pivots[0].DOComplete();
-            pivots[0].DORotate(new Vector3(0, 90 * multiplier, 0), .6f, RotateMode.WorldAxisAdd).SetEase(Ease.OutBack);
+            RotateCentorPivot();
         }
 
-        foreach(Transform t in objectsToHide) {
-            t.gameObject.SetActive(pivots[0].eulerAngles.y > 45 && pivots[0].eulerAngles.y < 90 + 45);
+        if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.UpArrow)) {
+            RotateRightPivot();
         }
+
+        // foreach(Transform t in objectsToHide) {
+        //     t.gameObject.SetActive(pivots[0].eulerAngles.y > 45 && pivots[0].eulerAngles.y < 90 + 45);
+        // }
 
         if (Input.GetKeyDown(KeyCode.R)) {
             SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().name); // why async?
         }
     }
 
+    public void RotateCentorPivot() {
+        int multiplier = Input.GetKey(KeyCode.RightArrow) ? 1 : -1;
+        pivots[0].DOComplete();
+        pivots[0].DORotate(new Vector3(0, 90 * multiplier, 0), .6f, RotateMode.WorldAxisAdd).SetEase(Ease.OutCirc);
+
+    }
     public void RotateRightPivot() {
+        int multiplier = Input.GetKey(KeyCode.DownArrow) ? 0 : -1;
         pivots[1].DOComplete();
-        pivots[1].DORotate(new Vector3(0, 0, 90), .6f).SetEase(Ease.OutBack);
+        pivots[1].DORotate(new Vector3(0, 0, 90 * multiplier), .6f).SetEase(Ease.OutCirc);
     }
 }
 
@@ -75,11 +80,13 @@ public class PathCondition {
     public List<SinglePath> paths;
 }
 
+[System.Serializable] // why serialize??
 public class Condition {
     public Transform conditionObject;
     public Vector3 eulerAngle;
 }
 
+[System.Serializable] // why serialize??
 public class SinglePath {
     public Walkable block;
     public int index; 
