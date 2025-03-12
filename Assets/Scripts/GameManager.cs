@@ -32,11 +32,19 @@ public class GameManager : MonoBehaviour
                 if (pc.conditions[i].conditionObject.eulerAngles == pc.conditions[i].eulerAngle) {
                     count += 1;
                 }
+
             }
+
+            if (pc.pathConditionName == "Left Connection") {
+                Debug.Log("pc: " + pc.pathConditionName  + " cnt: " + count);
+                Debug.Log(pc.conditions[0].conditionObject.eulerAngles + " / " + pc.conditions[0].eulerAngle);
+            }
+            
             
             foreach (SinglePath sp in pc.paths) {
                 sp.block.possiblePaths[sp.index].active = (count == pc.conditions.Count);
             }
+
         }
 
         if (player.walking) {

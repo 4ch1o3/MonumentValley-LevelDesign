@@ -277,7 +277,7 @@ MonoBehaviour:
   - pathConditionName: Left Connection
     conditions:
     - conditionObject: {fileID: 561649417}
-      eulerAngle: {x: 0, y: -90, z: 0}
+      eulerAngle: {x: 0, y: 270, z: 0}
     paths:
     - block: {fileID: 4023876416547921746}
       index: 0
@@ -8153,7 +8153,7 @@ MonoBehaviour:
   - target: {fileID: 2495855765494644831}
     active: 1
   - target: {fileID: 3382528542700574632}
-    active: 1
+    active: 0
   previousBlock: {fileID: 0}
   isStair: 0
   isLadder: 0
