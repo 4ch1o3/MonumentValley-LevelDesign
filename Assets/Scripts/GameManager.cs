@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
     public Transform[] objectsToHide;
 
     public PlayerController player;
+    float standardAngle = 360;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -23,22 +24,34 @@ public class GameManager : MonoBehaviour
     }
 
     // Update is called once per frame
+    Vector3 Vector3Mod(Vector3 v, float divisor)
+    {
+        Vector3 result = new Vector3(0, 0, 0);
+        // float x = (v.x % divisor + divisor) % divisor;
+        // float y = (v.y % divisor + divisor) % divisor;
+        // float z = (v.z % divisor + divisor) % divisor;
+
+        for (int i = 0; i < 3; i++) {
+            result[i] = (v[i] % divisor + divisor) % divisor;
+        }
+        return result;
+    }
     void Update()
     {
         foreach (PathCondition pc in pathConditions) {
             int count = 0;
             
             for (int i = 0; i < pc.conditions.Count; i++) {
-                if (pc.conditions[i].conditionObject.eulerAngles == pc.conditions[i].eulerAngle) {
+                if (pc.conditions[i].conditionObject.eulerAngles == Vector3Mod(pc.conditions[i].eulerAngle, standardAngle)) {
                     count += 1;
                 }
 
             }
 
-            if (pc.pathConditionName == "Left Connection") {
-                Debug.Log("pc: " + pc.pathConditionName  + " cnt: " + count);
-                Debug.Log(pc.conditions[0].conditionObject.eulerAngles + " / " + pc.conditions[0].eulerAngle);
-            }
+            // if (pc.pathConditionName == "Left Connection") {
+            //     Debug.Log("pc: " + pc.pathConditionName  + " cnt: " + count);
+            //     Debug.Log(pc.conditions[0].conditionObject.eulerAngles + " / " + pc.conditions[0].eulerAngle);
+            // }
             
             
             foreach (SinglePath sp in pc.paths) {
