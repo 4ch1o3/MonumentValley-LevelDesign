@@ -35,10 +35,7 @@ public class PlayerController : MonoBehaviour
                     FindPath();
                 }
             }
-
         }
-
-        
     }
     
     public void RayCastDown() {
@@ -89,6 +86,9 @@ public class PlayerController : MonoBehaviour
 
         if (nextCubes.Any()) {
             ExploreCube(nextCubes, visitedCubes);
+        }
+        else {
+            Clear();
         }
     }
 
