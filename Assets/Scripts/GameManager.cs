@@ -48,9 +48,9 @@ public class GameManager : MonoBehaviour
 
             }
 
-            // if (pc.pathConditionName == "Left Connection") {
+            // if (pc.pathConditionName == "Middle Connection") {
             //     Debug.Log("pc: " + pc.pathConditionName  + " cnt: " + count);
-            //     Debug.Log(pc.conditions[0].conditionObject.eulerAngles + " / " + pc.conditions[0].eulerAngle);
+            //     // Debug.Log(pc.conditions[0].conditionObject.eulerAngles + " / " + pc.conditions[0].eulerAngle);
             // }
             
             

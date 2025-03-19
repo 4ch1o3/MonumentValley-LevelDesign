@@ -18,17 +18,20 @@ public class PlayerController : MonoBehaviour
     
     void Update() {
         RayCastDown();
+
+        if (currentCube.GetComponent<Walkable>().movingGround) {
+            transform.parent = currentCube.parent;
+        }
+        else {
+            transform.parent = null;
+        }
     
         if (Input.GetMouseButtonDown(0)) {
             Ray mouseRay = Camera.main.ScreenPointToRay(Input.mousePosition); RaycastHit mouseHit;
 
             if (Physics.Raycast(mouseRay, out mouseHit)) {
-
-
                 if (mouseHit.transform.GetComponent<Walkable>() != null) {
-
                     clickedCube = mouseHit.transform;
-
                     FindPath();
                 }
             }
@@ -96,6 +99,7 @@ public class PlayerController : MonoBehaviour
             if (cube.GetComponent<Walkable>().previousBlock != null)
                 cube = cube.GetComponent<Walkable>().previousBlock;
             else {
+                Clear();
                 return;
             }
         }

@@ -12,6 +12,7 @@ public class Walkable : MonoBehaviour
     [Header("Booleans")]
     public bool isStair = false;
     public bool isLadder = false;
+    public bool movingGround = false;
     
     [Header("Offsets")]
     public float walkPointOffset = 0.5f;
